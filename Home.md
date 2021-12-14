@@ -118,6 +118,7 @@ Kedua solusi tersebut dapat diimplementasikan secara bersamaan, nanti bisa dibua
 ###    4 Technical Design
         4.1 Class Diagram
 ![UML](https://raw.githubusercontent.com/hilmatrix/Firebase/cloud-save/Technical%20Document/DILO%20UML.jpeg)
+
         4.2 Activity Diagram
 ![Flowchart](https://raw.githubusercontent.com/hilmatrix/Firebase/cloud-save/Technical%20Document/Dilo%20Flowchart.jpeg)
 
