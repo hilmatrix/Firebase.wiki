@@ -8,7 +8,7 @@ Untuk Technical Document dalam bentuk PDF dapat diunduh lewat link ini <BR>
 13 Desember 2021 - v0.1 - Hilman Mauludin - Menambahkan Technical Feature<BR>
 14 Desember 2021 - v0.2 - Hilman Mauludin - Membuat Class Diagram, Activity Diagram, dan lain-lain<BR>
 
-    1 Introduction 
+###    1 Introduction 
 Incremental Game merupakan sebuah permainan casual Click Game atau Tap Game dimana player diharuskan untuk klik berulang kali pada layar untuk bisa mendapatkan uang pada game yang selanjutnya digunakan pemain untuk menaikkan level Pekerja dari pemain. Game ini menerapkan pengecekan tombol untuk menambahkan uang,  pengecekan waktu interval untuk menghasilkan uang secara otomatis, membuat sistem Level Up, serta menerapkan Google Firebase untuk menyimpan  dan mengunduh progress pemain.
 
         1.1 Purpose & Objective
