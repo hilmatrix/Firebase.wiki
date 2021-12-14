@@ -25,7 +25,7 @@ Pada game ini akan diimplementasikan fitur-fitur berikut : <BR>
     • Notifikasi Achievement ketika Unlock pekerja.<BR>
     • Save dan Load<BR>
 
-    2 Technical Overview
+###    2 Technical Overview
         2.1 Target System Requirements
 Platform/OS: Minimum Android 4.1 (API Level 16) <BR>
 RAM: 512MB <BR>
@@ -50,7 +50,7 @@ Code  :  .cs - Code yang terpasang game<BR>
 Platform : Android Mobile <BR>
 Programming Language : Unity C#<BR>
 
-    3 Technical Feature
+###    3 Technical Feature
         3.1 Unlock dan Leveling Up pekerja.
 Pada game, pemain dapat mempunyai beberapa pekerja dengan level yang berbeda untuk menghasilkan uang, tetapi di awal hanya pemain hanya mempunyai satu pekerja saja, pekerja lain harus diaktifkan dengan membayar uang.
 
@@ -115,13 +115,13 @@ Solusi 1 merupakan solusi yang baik seandainya pemain tidak terhubung ke interne
 Kedua solusi tersebut dapat diimplementasikan secara bersamaan, nanti bisa dibuat pada layar utama untuk memilih untuk Load Progress dari Local atau dari Cloud.
 
 
-    4 Technical Design
+###    4 Technical Design
         4.1 Class Diagram
 ![UML](https://raw.githubusercontent.com/hilmatrix/Firebase/cloud-save/Technical%20Document/DILO%20UML.jpeg)
         4.2 Activity Diagram
 ![Flowchart](https://raw.githubusercontent.com/hilmatrix/Firebase/cloud-save/Technical%20Document/Dilo%20Flowchart.jpeg)
 
-    5 Administrative Data
+###    5 Administrative Data
         5.1  Google Firebase
 Package Name - com.hilmatrix.incremental_game <BR>
 project_number - 145223229056<BR>
@@ -130,10 +130,10 @@ storage_bucket - incremental-game-2ff6f.appspot.com<BR>
 Link website Project Firebase - https://console.firebase.google.com/u/0/project/incremental-game-2ff6f/overview<BR>
 User Account Firebase - hilmaul@gmail.com<BR>
 
-    6 Reusable Codes
+###    6 Reusable Codes
 Untuk sementara belum ada Reusable Code yang pernah dibuat.
 
-    7 Other Notes
+###    7 Other Notes
 Pada Gameplay dibuatkan 3 tombol dengan masing-masing dibuatkan Class kecil untuk menjalankan fungsi yang sederhana. Class-class tersebut yaitu :<BR>
 * SaveButton : Dirancang untuk memanggil fungsi Save() pada Class UserDataManager.<BR>
 * ClearProgress : Dirancang untuk mengosongkan data pada UserDataManager.Progress, kemudian kembali ke Scene Loading<BR>
